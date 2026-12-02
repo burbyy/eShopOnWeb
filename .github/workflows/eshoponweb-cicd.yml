@@ -9,7 +9,7 @@ env:
   LOCATION: westus2
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 641ee0b4-c72d-4381-81b4-63e40a750a16
-  WEBAPP-NAME: eshoponweb4224
+  WEBAPP-NAME: eshoponweb-webapp-sjb-4224
 
 jobs:
   #Build, test and publish .net web project in repository
